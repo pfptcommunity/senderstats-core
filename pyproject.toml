@@ -26,7 +26,7 @@ dependencies = [
 ]
 
 [project.urls]
-repository = "https://github.com/pfptcommunity/senderstats"
+repository = "https://github.com/pfptcommunity/senderstats-core"
 #homepage = "https://github.com/pfptcommunity/senderstats"
 #documentation = "https://github.com/pfptcommunity/senderstats"
 #changelog = "https://github.com/pfptcommunity/senderstats"
